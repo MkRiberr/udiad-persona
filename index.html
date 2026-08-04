@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACESSO.GG — Campeonato de CS para Atletas com Deficiência Motora</title>
+<meta name="description" content="Inscrições abertas para o Circuito ACESSO.GG de Counter-Strike, campeonato competitivo para atletas com deficiência motora ou física, com suporte total a controles adaptados.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+<div class="a11y-bar" role="region" aria-label="Preferências de acessibilidade">
+  <div class="wrap">
+    <span class="label">Preferências de leitura:</span>
+    <button class="a11y-btn" id="btnDecrease" type="button" aria-label="Diminuir tamanho do texto">A−</button>
+    <button class="a11y-btn" id="btnReset" type="button" aria-label="Redefinir tamanho do texto">A</button>
+    <button class="a11y-btn" id="btnIncrease" type="button" aria-label="Aumentar tamanho do texto">A+</button>
+    <button class="a11y-btn" id="btnContrast" type="button" aria-pressed="false">Alto contraste</button>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a href="#topo" class="logo">ACESSO<span class="dot">.</span>GG</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">Menu ☰</button>
+    <nav class="primary" id="mainNav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#acessibilidade">Acessibilidade</a></li>
+        <li><a href="#equipes">Equipes</a></li>
+        <li><a href="#inscricao">Inscrição</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero" id="topo">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Circuito 2026 · Temporada Fictícia</span>
+        <h1>Mira ajustada.<br>Jogo justo.</h1>
+        <p class="lead">O ACESSO.GG é o campeonato competitivo de Counter-Strike criado por e para atletas com deficiência motora ou física. Controle adaptado, tempo de reação respeitado, competição de verdade.</p>
+        <div class="cta-row">
+          <a href="#inscricao" class="btn btn-primary">Inscrever minha equipe</a>
+          <a href="#acessibilidade" class="btn btn-secondary">Ver suporte a controles adaptados</a>
+        </div>
+      </div>
+      <div class="reticle" aria-hidden="true">
+        <div class="reticle-inner">
+          <strong>32</strong>
+          <span>VAGAS ABERTAS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>32</b><span>equipes na temporada</span></div>
+      <div class="stat"><b>R$ 18.000</b><span>premiação total (fictícia)</span></div>
+      <div class="stat"><b>6</b><span>tipos de controle adaptado suportados</span></div>
+      <div class="stat"><b>0</b><span>limite de tempo nas partidas de fase de grupos</span></div>
+    </div>
+  </div>
+
+  <section id="sobre">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">// Sobre o campeonato</span>
+        <h2>Competição séria, regras pensadas para o corpo de cada atleta</h2>
+        <p>O ACESSO.GG nasceu para resolver um problema simples: campeonatos de CS tradicionais não consideram tempo de reação alternativo, configurações de mira com um só botão, joysticks adaptados ou fadiga muscular. Aqui, o regulamento é construído junto com os próprios atletas.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat-card">
+          <div class="icon" aria-hidden="true">⏱</div>
+          <h3>Tempo estendido</h3>
+          <p>Pausas técnicas ilimitadas por partida e tempo adicional de setup configurável por equipe, sem penalidade no placar.</p>
+        </div>
+        <div class="feat-card">
+          <div class="icon" aria-hidden="true">🎮</div>
+          <h3>Qualquer periférico</h3>
+          <p>Suporte homologado a joystick adaptado, switch access, eye-tracking, mouse de queixo e configurações one-handed.</p>
+        </div>
+        <div class="feat-card">
+          <div class="icon" aria-hidden="true">🪑</div>
+          <h3>Estações ajustáveis</h3>
+          <p>Nas etapas presenciais, mesas com altura regulável e cadeiras substituíveis pela cadeira de rodas do atleta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="acessibilidade" style="background:var(--bg-raised); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">// Acessibilidade do site (WCAG 2.2 — nível AA)</span>
+        <h2>Este site também foi feito para ser jogado com o corpo de cada um</h2>
+        <p>Como o público é majoritariamente formado por pessoas com deficiência motora ou física, priorizamos os critérios de sucesso do WCAG relacionados a interação por ponteiro, teclado e tempo.</p>
+      </div>
+      <div class="wcag-box">
+        <ul>
+          <li><strong>2.1.1 / 2.1.2 Teclado:</strong> todo o site é 100% operável via teclado, sem armadilhas de foco.</li>
+          <li><strong>2.4.7 Foco visível:</strong> contorno de foco de alto contraste em todos os elementos interativos.</li>
+          <li><strong>2.5.5 Tamanho do alvo:</strong> botões, links e campos com no mínimo 48×48px e espaçamento entre alvos.</li>
+          <li><strong>2.5.1 / 2.5.2 Gestos e cancelamento de ponteiro:</strong> nenhuma ação depende de arrastar, gesto multitoque ou clique duplo; toda ação dispara no "soltar", nunca no "pressionar".</li>
+          <li><strong>2.2.1 Tempo ajustável:</strong> a página não possui limite de tempo de sessão nem carrossel automático.</li>
+          <li><strong>1.4.4 / 1.4.10 Redimensionamento e reflow:</strong> texto ajustável até 200% sem perda de conteúdo e sem rolagem horizontal.</li>
+          <li><strong>1.4.3 Contraste:</strong> contraste mínimo de 4.5:1 em texto, com modo de alto contraste disponível na barra superior.</li>
+          <li><strong>2.5.3 Nome no papel (Label in Name):</strong> o texto visível dos botões corresponde ao nome acessível, compatível com comando de voz.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">// Equipes confirmadas (dados fictícios)</span>
+        <h2>Quem já garantiu vaga nesta temporada</h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <header>
+            <div class="team-badge">RL</div>
+            <div><h3>Roda Livre</h3><p class="role">Capitã: Ariane Souza</p></div>
+          </header>
+          <p>Equipe mista de São Paulo, especializada em jogadas com mira assistida.</p>
+          <span class="chip">Joystick adaptado</span><span class="chip">One-handed</span>
+        </div>
+        <div class="team-card">
+          <header>
+            <div class="team-badge">FN</div>
+            <div><h3>Firmeza Norte</h3><p class="role">Capitão: Diego Farias</p></div>
+          </header>
+          <p>Time de Belém, campeão da etapa piloto do circuito.</p>
+          <span class="chip">Switch access</span><span class="chip">Tempo estendido</span>
+        </div>
+        <div class="team-card">
+          <header>
+            <div class="team-badge">OA</div>
+            <div><h3>Olhar Alfa</h3><p class="role">Capitã: Renata Lima</p></div>
+          </header>
+          <p>Primeira equipe do circuito a competir majoritariamente com eye-tracking.</p>
+          <span class="chip">Eye-tracking</span><span class="chip">HUD ampliada</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="inscricao" style="background:var(--bg-raised); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">// Inscrição</span>
+        <h2>Inscreva sua equipe</h2>
+        <p>Preencha com calma — não há tempo limite para concluir este formulário. Campos marcados com * são obrigatórios.</p>
+      </div>
+
+      <div class="form-shell">
+        <div class="success-box" id="successBox" role="status" tabindex="-1">
+          <h3>Inscrição recebida ✔</h3>
+          <p style="margin:0;">Sua equipe foi registrada na lista de espera do Circuito ACESSO.GG. Enviaremos a confirmação por e-mail em até 3 dias úteis.</p>
+        </div>
+
+        <div class="error-summary" id="errorSummary" role="alert" tabindex="-1">
+          <h3>Revise os campos abaixo</h3>
+          <ul id="errorList"></ul>
+        </div>
+
+        <form id="regForm" novalidate>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="teamName">Nome da equipe *</label>
+              <input type="text" id="teamName" name="teamName" autocomplete="off">
+              <span class="field-error">Informe o nome da equipe.</span>
+            </div>
+
+            <div class="field">
+              <label for="captainName">Nome do(a) capitão(ã) *</label>
+              <input type="text" id="captainName" name="captainName" autocomplete="name">
+              <span class="field-error">Informe o nome do(a) capitão(ã).</span>
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail de contato *</label>
+              <input type="email" id="email" name="email" autocomplete="email">
+              <span class="field-error">Informe um e-mail válido.</span>
+            </div>
+
+            <div class="field">
+              <label for="phone">Telefone / WhatsApp</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel">
+              <p class="hint">Opcional — usamos só para avisos urgentes de mesa.</p>
+            </div>
+
+            <div class="field">
+              <label for="city">Cidade / Estado *</label>
+              <input type="text" id="city" name="city" autocomplete="address-level2">
+              <span class="field-error">Informe a cidade e o estado.</span>
+            </div>
+
+            <div class="field full">
+              <fieldset>
+                <legend>Tipo de controle adaptado usado pela equipe</legend>
+                <div class="radio-row">
+                  <input type="radio" id="ctrl1" name="controle" value="joystick">
+                  <label for="ctrl1">Joystick adaptado</label>
+                </div>
+                <div class="radio-row">
+                  <input type="radio" id="ctrl2" name="controle" value="switch">
+                  <label for="ctrl2">Switch access</label>
+                </div>
+                <div class="radio-row">
+                  <input type="radio" id="ctrl3" name="controle" value="eyetracking">
+                  <label for="ctrl3">Eye-tracking</label>
+                </div>
+                <div class="radio-row">
+                  <input type="radio" id="ctrl4" name="controle" value="onehand">
+                  <label for="ctrl4">Configuração one-handed</label>
+                </div>
+                <div class="radio-row">
+                  <input type="radio" id="ctrl5" name="controle" value="outro">
+                  <label for="ctrl5">Outro / vários</label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="field full">
+              <label for="needs">Necessidades específicas para o dia da partida</label>
+              <textarea id="needs" name="needs" placeholder="Ex.: mesa com altura ajustável, pausas extras entre rounds, intérprete de Libras na premiação..."></textarea>
+              <p class="hint">Essas informações são usadas apenas pela organização para preparar a estação de jogo.</p>
+            </div>
+
+            <div class="field full">
+              <div class="radio-row" style="align-items:flex-start;">
+                <input type="checkbox" id="agree" name="agree">
+                <label for="agree">Li e concordo com o regulamento do Circuito ACESSO.GG *</label>
+              </div>
+              <span class="field-error" id="agreeError">É necessário concordar com o regulamento para se inscrever.</span>
+            </div>
+          </div>
+
+          <div class="cta-row" style="margin-top:1.6rem;">
+            <button type="submit" class="btn btn-primary">Enviar inscrição</button>
+            <button type="reset" class="btn btn-secondary">Limpar formulário</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">// Perguntas frequentes</span>
+        <h2>Antes de inscrever, tire suas dúvidas</h2>
+      </div>
+      <div>
+        <details class="faq-item">
+          <summary>Preciso comprovar minha deficiência para me inscrever? <span class="plus">+</span></summary>
+          <p>Sim, pedimos um laudo simples no ato da confirmação, apenas para fins de elegibilidade na categoria. Nenhum dado médico é publicado.</p>
+        </details>
+        <details class="faq-item">
+          <summary>O campeonato aceita equipes mistas com jogadores sem deficiência? <span class="plus">+</span></summary>
+          <p>Cada equipe pode ter até 1 jogador convidado sem deficiência motora, respeitando o regulamento de cota da categoria.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Existe categoria para quem joga só com o teclado, sem mouse? <span class="plus">+</span></summary>
+          <p>Sim. A categoria "Full Keyboard" tem servidores e configurações de sensibilidade próprias, homologadas separadamente.</p>
+        </details>
+        <details class="faq-item">
+          <summary>As etapas são online ou presenciais? <span class="plus">+</span></summary>
+          <p>A fase de grupos é 100% online. As finais são presenciais, em local com acessibilidade arquitetônica completa e transporte adaptado.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <a href="#topo" class="logo">ACESSO<span class="dot">.</span>GG</a>
+      <p style="max-width:32ch; margin-top:.8rem;">Campeonato fictício criado como exemplo de site acessível (WCAG) para atletas com deficiência motora ou física.</p>
+    </div>
+    <nav aria-label="Links do rodapé">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#acessibilidade">Declaração de acessibilidade</a></li>
+        <li><a href="#inscricao">Inscrição</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Contato">
+      <ul>
+        <li><a href="mailto:contato@acesso.gg.exemplo">contato@acesso.gg.exemplo</a></li>
+        <li><a href="#topo">WhatsApp: (11) 0000-0000 (fictício)</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="fine wrap">Todos os nomes de equipes, atletas e valores de premiação são fictícios, criados para fins de demonstração de acessibilidade web. © 2026 ACESSO.GG.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
